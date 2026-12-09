@@ -39,7 +39,7 @@ The **Small Business Payroll & HR** market is estimated at **$30–40B globally*
 
 ## 🔓 Open-Source GitHub Projects
 
-| Project | ⭐ Stars | Description |
+| Project | ⭐ GitHub_Stars | Description |
 |---------|---------|-------------|
 | **[Odoo (HR, Payroll, Time Off & Attendance)](https://github.com/odoo/odoo)** | [![GitHub Repo stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers) | Modular open-source business suite providing integrated apps for employee directories, kiosk attendance, PTO approvals, recruitment, expenses, and payroll rules. |
 | **[Frappe HR (ERPNext HR & Payroll)](https://github.com/frappe/hrms)** | [![GitHub Repo stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers) | Comprehensive open-source HR and payroll platform built on the Frappe Framework covering employee onboarding, leave, shifts, attendance, expenses, and automated payroll runs. |
@@ -67,7 +67,7 @@ The **Small Business Payroll & HR** market is estimated at **$30–40B globally*
 | **[Snipe-IT](https://github.com/snipe/snipe-it)** | [![GitHub Repo stars](https://img.shields.io/github/stars/snipe/snipe-it?style=social&color=white)](https://github.com/snipe/snipe-it/stargazers) | Tracking employee laptops, phones, and equipment assigned during HR onboarding and offboarding. |
 | **[authentik](https://github.com/goauthentik/authentik)** | [![GitHub Repo stars](https://img.shields.io/github/stars/goauthentik/authentik?style=social&color=white)](https://github.com/goauthentik/authentik/stargazers) | Centralized Single Sign-On (SSO) and MFA securing self-hosted employee self-service HR and payslip portals. |
 
-> **Sorting**: By GitHub stars (descending). Star badges link to each repo's stargazers page.
+> **Sorting**: By GitHub_Stars (descending). Stars_Badges link to each repo's stargazers page.
 
 ---
 
